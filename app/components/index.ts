@@ -1,3 +1,4 @@
 import NavBar from "./nav-bar";
+import Hello from "./hello";
 
-export { NavBar };
+export { NavBar, Hello };

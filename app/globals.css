@@ -1,5 +1,14 @@
 @import "tailwindcss";
 
+@layer base {
+  :root {
+    --font-georama: "Georama", sans-serif;
+    --font-roboto-mono: "Roboto Mono", monospace;
+    --font-sf-pro: "SF Pro Display", sans-serif;
+    --font-homemade-apple: "Homemade Apple", cursive;
+  }
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -8,8 +17,10 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --font-display: var(--font-georama), sans-serif;
+  --font-mono: var(--font-roboto-mono);
+  --font-sf-pro: var(--font-sf-pro);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,7 +33,6 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
   height: 100dvh;
   background-image: url("/images/wallpaper.png");
   background-size: cover;

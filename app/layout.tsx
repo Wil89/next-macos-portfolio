@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { Georama, Roboto_Mono } from "next/font/google";
+import { Georama, Roboto_Mono, Homemade_Apple } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 import { NavBar } from "./components";
 
-const georamaSans = Georama({
-  variable: "--font-georama-sans",
+const georama = Georama({
+  variable: "--font-georama",
   subsets: ["latin"],
 });
 
@@ -14,25 +14,10 @@ const robotoMono = Roboto_Mono({
   subsets: ["latin"],
 });
 
-const sfPro = localFont({
-  src: [
-    {
-      path: "../public/fonts/SF-Pro-Display-Regular.otf",
-      weight: "400",
-      style: "normal",
-    },
-    {
-      path: "../public/fonts/SF-Pro-Display-Medium.otf",
-      weight: "500",
-      style: "medium",
-    },
-    {
-      path: "../public/fonts/SF-Pro-Display-Bold.otf",
-      weight: "700",
-      style: "bold",
-    },
-  ],
-  variable: "--font-sf-pro",
+const homemadeApple = Homemade_Apple({
+  variable: "--font-homemade-apple",
+  subsets: ["latin"],
+  weight: "400",
 });
 
 export const metadata: Metadata = {
@@ -48,7 +33,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${georamaSans.variable} ${robotoMono.variable} ${sfPro.variable} antialiased`}
+        className={`${georama.variable} ${robotoMono.variable} ${homemadeApple.variable} antialiased`}
       >
         <NavBar />
         {children}
